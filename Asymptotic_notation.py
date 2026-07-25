@@ -22,7 +22,7 @@ for name in names:
     if name == target:
         break
 
-print("Search for ",target, ",Steps =",steps, "Omega(1) - The best case lower bound.")
+print("Search for ",target, "Steps =",steps, "Omega(1) - The best case lower bound.")
 
 target = "Kabir"
 steps = 0
@@ -31,7 +31,7 @@ for name in names:
     if name == target:
         break
 
-print("Search for ",target, ",Steps =" ,steps, "O(n)=", n," -The worst case upper bound.")
+print("Search for ",target, "Steps =" ,steps, "O(n)=", n," -The worst case upper bound.")
 print()
 
 #Part 4
@@ -46,11 +46,9 @@ for i in range(n):
 print("Total comparisons : ",steps, "O(n^2) drops constants - keep n^2")
 print()
 
-#Part 5
+    #Part 5
+
 print("=====Asymptotic Summary=====")
 print("Theta(1) : Index access - always 1 step, tight bound")
 print("Omega(1) : best case - found in 1 step, lower bound")
 print("O(n) : worst case - found after n = ",n,"steps,  upper bound")
-print("O(n^2) : pair check - n*(n-1)/2 =", n*(n-1)//2 ,"comparisons.")
-print()
-print("Drop constants. Keep the dominant term. This is the ASYMPTOTIC ANALYSIS!")
